@@ -10,6 +10,26 @@ All notable user-visible and operator-visible changes are recorded here. This fi
 
 ### Changed
 
+- None.
+
+### Fixed
+
+- None.
+
+### Removed or deprecated
+
+- None.
+
+## 1.0.0-rc.6 - 2026-12-07
+
+Go toolchain go1.26.11 only. Notes: [docs/releases/v1.0.0-rc.6.md](docs/releases/v1.0.0-rc.6.md).
+
+### Added
+
+- None.
+
+### Changed
+
 - Go toolchain 1.26.10 → 1.26.11 (go.mod `toolchain`, CI `GO_VERSION` in `.github/workflows/ci.yml` and `release.yml`, Dockerfile `golang:1.26.11-alpine`, design decision D18, remaining-work release env); go1.26.11 includes security fixes to cgo, the go command, the compiler, the linker and net/http.
 
 ### Fixed
